@@ -1,0 +1,6 @@
+{
+  "name": "Apex Horizon",
+  "description": "High-graphics 3D coastal canyon supercar racing game with real-time WebSocket multiplayer rooms, drift physics, and AI rivals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
